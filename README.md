@@ -45,8 +45,8 @@ radiokerho-porttibot/
 ### 1. Kloonaa repositorio
 
 ```bash
-git clone https://github.com/sinun-käyttäjä/radiokerho-porttibot.git
-cd radiokerho-porttibot
+git clone https://github.com/oh2k/teleportsari.git
+cd teleportsari
 ```
 
 ### 2. Luo virtuaaliympäristö ja asenna riippuvuudet
